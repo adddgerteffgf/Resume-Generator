@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+#page-header {
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    padding: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+
+/* Main form container */
+#cv-form {
+    background: #f7f9fc;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 50px;
+    
+  }
+  
+  /* Form titles */
+  #cv-form h1, #cv-form h3 {
+    font-weight: 700;
+    color: #0d6efd;
+  }
+  
+  /* Form group spacing */
+  #cv-form .form-group {
+    margin-bottom: 20px;
+  }
+  
+  /* Form input fields */
+  #cv-form input[type="text"],
+  #cv-form input[type="email"],
+  #cv-form input[type="file"],
+  #cv-form textarea {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+  }
+  
+  /* On focus */
+  #cv-form input[type="text"]:focus,
+  #cv-form input[type="email"]:focus,
+  #cv-form input[type="file"]:focus,
+  #cv-form textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: none;
+  }
+  
+  /* Labels */
+  #cv-form label {
+    font-weight: 600;
+    color: #495057;
+  }
+  
+  /* Social links section */
+  #cv-form .social_links .Social_header ,.hobby {
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 20px;
+    display: block;
+    color: #0d6efd;
+  }
+  
+  /* Hobby, Work Exp, Skills Buttons */
+  #cv-form .work_container button {
+    margin-top: 10px;
+    border-radius: 20px;
+  }
+  
+  /* Generate CV button */
+  #cv-form .resume button {
+    margin-top: 30px;
+    padding: 10px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    border: none;
+    transition: background 0.3s;
+  }
+  
+  #cv-form .resume button:hover {
+    background: linear-gradient(135deg, #6610f2, #0d6efd);
+  }
+  
+  /* Page Header */
+  #page-header h1 {
+    font-weight: 900;
+    font-size: 40px;
+  }
+  
+  #page-header p {
+    font-size: 16px;
+    color: #6c757d;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    #cv-form {
+      padding: 20px;
+    }
+    #page-header h1 {
+      font-size: 32px;
+    }
+    #hobby_section {
+        align-items: center;
+     
+    }
+
+    
+    
+
+    
+  }
+
+
+  
+.rows{
+    margin-top: 5rem;
+}
+.form-group{
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+}
+
+.social_links{
+    margin-top: 3rem;
+}
+.Social_header{
+    display: inline-block;
+    padding-bottom: 1rem;
+}
+
+.hobby{
+    margin-top: 2rem;
+}
+
+/*  */
+#cv-template{
+    display: none;
+}
+.my_img{
+    width: 250px;
+    
+}
+.resume{
+    margin-bottom: 2rem;
+}
+
+
+@media print {
+    body, html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    #cv-form {
+        display: none !important;
+    }
+
+    #cv-template {
+        display: block !important;
+        width: 100%;
+        height: 100%;
+        transform: scale(0.73); /* Adjusted for A4 landscape */
+        transform-origin: top left;
+        page-break-inside: avoid;
+        overflow: hidden;
+    }
+
+    .card,
+    .row,
+    .col-md-4,
+    .col-md-8 {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    /* @page {
+        size: A4 landscape;
+        margin: 0;
+    } */
+
+    #printCVBtn {
+        display: none !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+
+
+
+
+
+  /* General container */
+/* =========================================cv template================================== */
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+#cv-template {
+    display: none;
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: auto;
+    padding: 20px;
+}
+
+
+/* ==== Left Sidebar ==== */
+#cv-template .col-md-4 {
+    background-color: #0d2b4e;
+    color: #ffffff;
+    padding: 30px 20px;
+    min-height: 100%;
+}
+
+#cv-template .col-md-4 img.my_img {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+#cv-template .col-md-4 p,
+#cv-template .col-md-4 a {
+    color: #ffffff;
+    font-size: 14px;
+    margin: 10px 0;
+    text-decoration: none;
+    word-break: break-word;
+}
+
+#cv-template .col-md-4 hr {
+    border-top: 1px solid #ffffff30;
+    margin: 20px 0;
+}
+
+/* ==== Right Main Content ==== */
+#cv-template .col-md-8 {
+    padding: 30px;
+}
+
+#cv-template .col-md-8 h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+#cv-template .col-md-8 h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #0d2b4e;
+    text-transform: uppercase;
+}
+
+#cv-template .col-md-8 p {
+    font-size: 14px;
+    color: #333;
+}
+
+#cv-template .card {
+    border: none;
+    margin-bottom: 20px;
+}
+
+#cv-template .card-header {
+    background-color: transparent;
+    padding: 0;
+    border-bottom: 2px solid #0d2b4e;
+    margin-bottom: 10px;
+}
+
+#cv-template .ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+#cv-template ul li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* hobby */
+
+
+/* Hobby Card Container */
+/* Hobby Section Styling */
+#hobby_section {
+    display: flex;
+    flex-direction: column;
+    background-color: #0d2b4e;; /* Matches the blue theme of the left column */
+    border-radius: 8px;
+    overflow: hidden;
+    color: white;
+}
+
+/* Header */
+#hobby_header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: transparent;
+}
+
+#hobby_header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+    align-self: flex-start;
+    color: white;
+}
+
+/* Body */
+#hobby_body {
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* List */
+#hbT {
+    list-style-type: disc !important;
+    padding-left: 5px !important;
+    margin: 0;
+    display: block;
+    
+    
+    
+}
+
+
+#hbt ul{
+    color: white;
+}
+
+
+#hbT li {
+    list-style-type: disc !important;
+    display: list-item !important;
+    text-align: left;
+    margin-left: 10px;
+    color: white;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+/* === Print CV button styling (hidden in print) === */
+
